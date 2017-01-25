@@ -26,21 +26,21 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 ##**Question 3:**
 Create Wiki page. Create a wiki page for your lab assignment through Github.
 ###**Answer:**
- Created a wiki.
+ Created a wiki named Lab Assignment1.
 
 ##**Question 4:**
 Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
 ###**Answer:**
-Created a repository named ASE_ASSIGNMENTS.
+##Created a repository named ASE_ASSIGNMENTS.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/CreateRepo.PNG)
 
-Cloning the Repository from Remote Github to desktop
+##Cloning the Repository from Remote Github to desktop
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/CloneRepo.png)
 
 
-Cloned in Desktop
+##Cloned in Desktop
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/Desk.PNG)
 
