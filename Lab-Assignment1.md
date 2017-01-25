@@ -23,5 +23,16 @@ Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/Milestone3.PNG)
 
+##**Question 3:**
+Create Wiki page. Create a wiki page for your lab assignment through Github.
+###**Answer:**
+ Created a wiki.
+
+##**Question 4:**
+Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
+###**Answer:**
+Created a repository named ASE_ASSIGNMENTS.
+
+
 
 
