@@ -2,5 +2,7 @@
 ### Class Id: 52
 ### Email: smyx4@mail.umkc.edu
 
-##
+##**Assignment 1**
+
+Question 1:
 
