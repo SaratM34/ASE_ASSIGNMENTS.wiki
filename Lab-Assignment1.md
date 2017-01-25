@@ -14,7 +14,7 @@ A user can create an account and add friends using their mobile number or email 
 
 ##**Question 2:**
 **Create ZenHub Tool Account.** 
-###Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 ###**Answer:**
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/Milestone1.PNG)
 
