@@ -33,6 +33,19 @@ Create GitHub Account. Create a repository in remote Github. Clone it to local m
 ###**Answer:**
 Created a repository named ASE_ASSIGNMENTS.
 
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/CreateRepo.PNG)
+
+Cloning the Repository from Remote Github to desktop
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/CloneRepo.png)
+
+
+Cloned in Desktop
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment1/Documentation/Desk.PNG)
+
+
+
 
 
 
