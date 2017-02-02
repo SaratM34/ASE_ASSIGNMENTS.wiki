@@ -53,11 +53,11 @@
 
 ### Directions and Weather 1
 
-https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Direction%26Weather.PNG
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Direction%26Weather.PNG)
 
 ### Directions and Weather 2
 
-https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Direction%26Weather2.PNG
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Direction%26Weather2.PNG)
 
 
 
