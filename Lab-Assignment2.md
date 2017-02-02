@@ -59,6 +59,14 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Direction%26Weather2.PNG)
 
+### Code Quality 1
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Codequal1.PNG)
+
+### Code Quality 2
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment2/Documentation/Codequal2.PNG)
+
 
 
 
