@@ -41,7 +41,7 @@
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment3/Documentation/Homepage.PNG)
 
 **Mashup Page:**
-The Mashup uses Clarifai API for retrieving tags from a given image and uClassify API for mood analysis of the given image using the tags that are retrieved and a Text to Speech API which converts the Tags from text to speech.
+The Mashup uses **Clarifai API** for retrieving tags from a given image and **uClassify API** for mood analysis of the given image using the tags that are retrieved and a **Text to Speech API** which converts the Tags from text to speech.
 <p>Below is the link for the recorded text to speech:</p>
 https://soundcloud.com/user-718761990/texttospeech/s-xp7HV
 
