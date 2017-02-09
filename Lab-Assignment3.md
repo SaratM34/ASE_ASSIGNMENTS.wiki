@@ -4,6 +4,11 @@
 ### Class Id: 52
 ### Mail: smyx4@mail.umkc.edu
 
+## API's used for Mashup:
+* Clarifai
+* uClassify
+* Text to Speech
+
 ## Wireframes
 
 **Login Page Wireframe:**
