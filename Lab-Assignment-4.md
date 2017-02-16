@@ -4,7 +4,7 @@
 ### Mail: smyx4@mail.umkc.edu
 
 ### API USED:
-* Google Vision API for Barcode Scanner
+* Google Vision API for QR Scanner
 
 ## Application Screenshots:
 
@@ -27,6 +27,8 @@
 ## SCAN OUTPUT FOR QR CODE1:
 
 ### QR CODE:
+* The following QR code has the informtion **"ASE LAB ASSIGNMENT 4"**.
+
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment4/Documentation/TextBarcode.png)
 
 ### SCAN QR:
@@ -36,6 +38,8 @@
 ## SCAN OUTPUT FOR QR CODE2:
 
 ### QR CODE:
+* The following QR code has the information **"http://www.umkc.edu"**.
+
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment4/Documentation/URLBarcode.png)
 
 ### SCAN QR:
