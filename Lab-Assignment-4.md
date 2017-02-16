@@ -31,7 +31,7 @@
 ## SCAN OUTPUT FOR QR CODE1:
 
 ### QR CODE:
-* The following QR code has the informtion **"ASE LAB ASSIGNMENT 4"**.
+* The following QR code has the information **"ASE LAB ASSIGNMENT 4"**.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment4/Documentation/TextBarcode.png)
 
