@@ -5,15 +5,15 @@
 
 ## Screenshots:
 
-* Login Page:
+* **Login Page:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170219-193339.png)
 
-* Invalid Credentials:
+* **Invalid Credentials:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170219-193318.png)
 
-* Register Page:
+* **Register Page:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165224.png)
 
@@ -41,13 +41,13 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165559.png)
 
-*Upload image through camera:
-
-![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165815.png)
-
 *Camera
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165759.png)
+
+*Upload image through camera:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165815.png)
 
 *Homepage1 with camera image:
 
