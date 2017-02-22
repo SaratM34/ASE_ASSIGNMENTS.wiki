@@ -45,6 +45,8 @@
 * **Upload image through camera:**
 * On clicking the android image on the page the camera will open. On taking photo the photo will be uploaded to the register page.
 
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165224.png)
+
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165815.png)
 
 * **Camera:**
