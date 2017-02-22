@@ -17,47 +17,48 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165224.png)
 
-* Upload Image from Gallery:
+* **Upload Image from Gallery:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165233.png)
 
-* Gallery:
+* **Gallery:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165414.png)
 
-*Image Uploaded to gallery:
+* **Image Uploaded to gallery:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165442.png)
 
-*Homepage1 with gallery upload:
+* **Homepage1 with gallery upload:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165541.png)
 
-*Homepage2 with gallery upload:
+* **Homepage2 with gallery upload:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165552.png)
 
-*Homepage3 with gallery upload:
+* **Homepage3 with gallery upload:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165559.png)
 
-*Camera
+* **Camera:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165759.png)
 
-*Upload image through camera:
+*** Upload image through camera:**
+* On clicking the android image on the page the camera will open. On taking photo the photo will be uploaded to the register page.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165815.png)
 
-*Homepage1 with camera image:
+* **Homepage1 with camera image:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165820.png)
 
-*Homepage2 with camera image:
+* **Homepage2 with camera image:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165830.png)
 
-*Homepage3 with camera image:
+* **Homepage3 with camera image:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165836.png)
 
