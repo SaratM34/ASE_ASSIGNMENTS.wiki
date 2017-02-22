@@ -26,7 +26,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165414.png)
 
-* **Image Uploaded to gallery:**
+* **Image Uploaded from gallery:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165442.png)
 
