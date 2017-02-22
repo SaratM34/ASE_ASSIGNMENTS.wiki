@@ -7,7 +7,7 @@
 
 * Login Page:
 
-![](login: https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170219-193339.png)
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170219-193339.png)
 
 * Invalid Credentials:
 
