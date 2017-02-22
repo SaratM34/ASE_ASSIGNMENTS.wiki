@@ -48,11 +48,11 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165224.png)
 
-![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165815.png)
-
-* **Camera:**
-
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165759.png)
+
+* **Image Uploaded from Camera:**
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment5/Documentation/Screenshot_20170222-165815.png)
 
 * **Homepage1 with camera image:**
 
