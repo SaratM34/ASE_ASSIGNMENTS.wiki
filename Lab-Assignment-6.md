@@ -4,6 +4,11 @@
 ### Class Id: 52
 ### Email: smyx4@mail.umkc.edu
 
+**The following wiki contains:**
+* VR Player
+* Treasure Hunt
+* Smart Watch App
+
 ## Screenshots:
 
 ## VR APP:
