@@ -43,7 +43,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt2.png)
 
-* **Treasure Hunt3:**
+* **Treasure Hunt3:** On clicking the cude on the screen when the color is orange the cube will relocate.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt3.png)
 
