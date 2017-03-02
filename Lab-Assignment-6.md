@@ -54,19 +54,19 @@
 
 ## SmartWatch App:
 
-* **App Home:**
+* **App Home:** App interface on android mobile. On clicking the locate button the app in the watch show the current location of the user.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/AppHome.png)
 
-* **Allow Access:**
+* **Allow Access:** Allowing location access to android app.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Access.png)
 
-* **Emulator:**
+* **Emulator:** Showing that android app is connected to watch emulator in android studio.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Emulator.png)
 
-* **App Drawer:**
+* **App Drawer:** Showing the installed "wear app".
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/App.PNG)
 
@@ -74,7 +74,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/WatchUI.PNG)
 
-* **Home:**
+* **Home:** The location is retrieved using the geolocation of device connected to watch.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Home.PNG)
 
