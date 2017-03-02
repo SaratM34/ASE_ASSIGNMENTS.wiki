@@ -8,7 +8,7 @@
 
 ## VR APP:
 
-* **Home Page:**
+* **Home Page:**Home page of the VR video player.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/VR%20Home.png)
 
@@ -16,7 +16,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/VR%20Home2.png)
 
-* **VR Video1:**
+* **VR Video1:** Video showing the 360 degree vie with audio.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/screen1.png)
 
@@ -35,7 +35,7 @@
 
 ## Treasure Hunt:
 
-* **Treasure Hunt1:**
+* **Treasure Hunt1:** Treasure hunt game to locate the cube by rotating head in all angles.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt1.png)
 
