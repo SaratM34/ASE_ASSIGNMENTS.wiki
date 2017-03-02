@@ -71,13 +71,13 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Emulator.png)
 
-* **App Drawer:** Showing the installed "wear app".
-
-![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/App.PNG)
-
 * **Watchface:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/WatchUI.PNG)
+
+* **App Drawer:** Showing the installed "wear app".
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/App.PNG)
 
 * **Home:** The location is retrieved using the geolocation of device connected to watch.
 
