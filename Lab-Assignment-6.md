@@ -8,10 +8,12 @@
 
 ## VR APP:
 
-* Home Page:
+** * Home Page:**
+
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/VR%20Home.png)
 
-* Home Page2:
+** * Home Page2:**
+
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/VR%20Home2.png)
 
 * VR Video1:
