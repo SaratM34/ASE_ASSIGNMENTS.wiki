@@ -8,77 +8,77 @@
 
 ## VR APP:
 
-** * Home Page:**
+* **Home Page:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/VR%20Home.png)
 
-** * Home Page2:**
+* **Home Page2:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/VR%20Home2.png)
 
-* VR Video1:
+* **VR Video1:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/screen1.png)
 
-* VR Video2:
+* **VR Video2:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/screen2.png)
 
-* VR Video3:
+* **VR Video3:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/screen3.png)
 
-* VR Video4:
+* **VR Video4:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/VR%20Player/screen4.png)
 
 
 ## Treasure Hunt:
 
-* Treasure Hunt1:
+* **Treasure Hunt1:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt1.png)
 
-* Treasure Hunt2:
+* **Treasure Hunt2:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt2.png)
 
-* Treasure Hunt3:
+* **Treasure Hunt3:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt3.png)
 
-* Treasure Hunt4:
+* **Treasure Hunt4:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/TreasureHunt/TreasureHunt4.png)
 
 
 ## SmartWatch App:
 
-* App Home:
+* **App Home:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/AppHome.png)
 
-* Allow Access:
+* **Allow Access:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Access.png)
 
-* Emulator:
+* **Emulator:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Emulator.png)
 
-* App Drawer:
+* **App Drawer:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/App.PNG)
 
-*Watchface:
+* **Watchface:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/WatchUI.PNG)
 
-* Home:
+* **Home:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Home.PNG)
 
-* Location:
+* **Location:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment6/Documentation/Watch/Location.PNG)
 
