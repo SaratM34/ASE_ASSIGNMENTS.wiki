@@ -55,6 +55,10 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment7/Documentation/android_home_page2.PNG)
 
+**HomePage3:**
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment7/Documentation/Androidhomeimage.png)
+
 **TestCases:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment7/Documentation/Testcase.PNG)
