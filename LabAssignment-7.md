@@ -3,7 +3,7 @@
 
 **Objective:** The objective of this assignment is to create an hybrid application using Ionic framework. The application uses GoogleMaps, Geolocation and Google places API's to get the restaurants nearest to the user's location. And the user will be to get the location of the restaurant and can also look at the pictures of the restaurant.
 
-**Assignment:**
+**Assignment:** Create two pages login and register and on clicking login the page must redirect to homepage. Which should be the mashup of two web services. Also, have to create an mobile application related to my project. The application should have good UI. Should write atleast three test cases.
 
 ## Screenshots:
 
