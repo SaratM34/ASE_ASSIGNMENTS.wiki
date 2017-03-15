@@ -7,5 +7,53 @@
 
 ## Screenshots:
 
+Login Page:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Login.PNG)
+
+SignUp Page:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Signup.PNG)
+
+Failed login:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/FailedLogin.PNG)
+
+Successful login:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/SuccessLogin.PNG)
+
+Restuarants:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Nearby2.PNG)
+
+Restaurant:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Restuarant3.PNG)
+
+Restaurant Location:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Restaurant%20location.PNG)
+
+Restaurant Image:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RestaurantImage.PNG)
+
+Android Login:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Screenshot_20170315-183249.png)
+
+Android Signup:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Screenshot_20170315-183255.png)
+
+Coordinated Home:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Capture.PNG)
+
+Coordinates:
+
+
+
 
 
