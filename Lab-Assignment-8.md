@@ -34,7 +34,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Capture.PNG)
 
-**Get Coordinates:** On clicking get location the latitude and longitude of the location will be shown.
+**Get Coordinates:** On clicking get location the latitude and longitude of the location will be shown by using cordova geo location plugin.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Coordinates.PNG)
 
