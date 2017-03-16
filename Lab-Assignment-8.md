@@ -35,7 +35,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Coordinates.PNG)
 
-**Restuarants:** Home page shows the list of restaurants near to the user based on the geolocation.
+**Restuarants:** On clicking Nearby the page is redirected to Home page that shows the list of restaurants near to the user based on the geolocation.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Nearby2.PNG)
 
