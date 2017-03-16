@@ -5,6 +5,9 @@
 
 **Assignment:** Extend the lab assignment 7 project by adding atleast one cordova plugin related to the project. Use YSlow on all HTML pages to analyse the performance of the web pages and deploy the application on android device.
 
+**Plugin used:**
+* Cordova GeoLocation plugin
+
 ## Screenshots:
 
 **Loginpage:**
