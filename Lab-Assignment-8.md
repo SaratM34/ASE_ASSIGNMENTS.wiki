@@ -23,15 +23,15 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/SuccessLogin.PNG)
 
-**Allow Location:**
+**Allow Location:** user must allow the location to retrieve his location coordinates.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AllowLocation.PNG)
 
-**Coordinates:**
+**Coordinates:** 
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Capture.PNG)
 
-**Get Coordinates:**
+**Get Coordinates:** On clicking get location the latitude and longitude of the location will be shown.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Coordinates.PNG)
 
@@ -80,6 +80,8 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Androidhomeimage.png)
 
+##Performance Analysis:
+
 **Login Page Yslow:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/loginyslow.PNG)
@@ -96,7 +98,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RestaurantYslow.PNG)
 
-**TestCases:**
+**TestCases:** Following are the test cases for the web application.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/labtest.PNG)
 
