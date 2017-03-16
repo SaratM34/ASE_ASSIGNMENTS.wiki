@@ -23,6 +23,18 @@ Successful login:
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/SuccessLogin.PNG)
 
+Allow Location:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AllowLocation.PNG)
+
+Coordinates:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Capture.PNG)
+
+Get Coordinates:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Coordinates.PNG)
+
 Restuarants:
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Nearby2.PNG)
@@ -49,9 +61,40 @@ Android Signup:
 
 Coordinated Home:
 
-![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Capture.PNG)
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AndroidCoor.png)
 
 Coordinates:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AndroidResult.png)
+
+Android Home Page 1:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/android_home_page.png)
+
+
+Android Home Page 2:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/android_home_page2.PNG)
+
+Android Home Page 3:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Androidhomeimage.png)
+
+Login Page Yslow:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/loginyslow.PNG)
+
+Register Page Yslow:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RegisterYslow.PNG)
+
+Location Coordinates Page Yslow:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/PlugYslow.PNG)
+
+Resturant Page Yslow:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RestaurantYslow.PNG)
 
 
 
