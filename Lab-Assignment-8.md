@@ -7,96 +7,96 @@
 
 ## Screenshots:
 
-Login Page:
+**Loginpage:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Login.PNG)
 
-SignUp Page:
+**Signup Page:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Signup.PNG)
 
-Failed login:
+**Failed login:** On giving wrong credentials "error" popup will be displayed.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/FailedLogin.PNG)
 
-Successful login:
+**Successful login:** On giving the correct credentials "success" popup will be displayed and page will be navigated to Homepage.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/SuccessLogin.PNG)
 
-Allow Location:
+**Allow Location:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AllowLocation.PNG)
 
-Coordinates:
+**Coordinates:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Capture.PNG)
 
-Get Coordinates:
+**Get Coordinates:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Coordinates.PNG)
 
-Restuarants:
+**Restuarants:** Home page shows the list of restaurants near to the user based on the geolocation.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Nearby2.PNG)
 
-Restaurant:
+**Restaurant Detail:** On clicking particular restaurant details of the restaurant will be displayed.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Restuarant3.PNG)
 
-Restaurant Location:
+**Restaurant Location:** On clciking the get location the location of the restaurant will be displayed.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Restaurant%20location.PNG)
 
-Restaurant Image:
+**Restaurant Images:** On clicking pictures the pictures of the restaurant will be displayed.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RestaurantImage.PNG)
 
-Android Login:
+**Android Login:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Screenshot_20170315-183249.png)
 
-Android Signup:
+**Android Signup:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Screenshot_20170315-183255.png)
 
-Coordinated Home:
+**Coordinated Home:** 
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AndroidCoor.png)
 
-Coordinates:
+**Coordinates:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/AndroidResult.png)
 
-Android Home Page 1:
+**Android Home Page 1:** 
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/android_home_page.png)
 
 
-Android Home Page 2:
+**Android Home Page 2:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/android_home_page2.PNG)
 
-Android Home Page 3:
+**Android Home Page 3:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/Androidhomeimage.png)
 
-Login Page Yslow:
+**Login Page Yslow:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/loginyslow.PNG)
 
-Register Page Yslow:
+**Register Page Yslow:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RegisterYslow.PNG)
 
-Location Coordinates Page Yslow:
+**Location Coordinates Page Yslow:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/PlugYslow.PNG)
 
-Resturant Page Yslow:
+**Restaurant Page Yslow:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RestaurantYslow.PNG)
 
-TestCases:
+**TestCases:**
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/labtest.PNG)
 
