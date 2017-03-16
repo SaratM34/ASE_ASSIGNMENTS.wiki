@@ -96,6 +96,10 @@ Resturant Page Yslow:
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/RestaurantYslow.PNG)
 
+TestCases:
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment8/Documentation/labtest.PNG)
+
 
 
 
