@@ -11,7 +11,7 @@
 
 ## Screenshots:
 
-**Homepage 1:**
+**Homepage 1:** 
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/mashup%20page.PNG)
 
@@ -19,7 +19,7 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/mashup2.PNG)
 
-**Server Running:**
+**Server Running:** The below screenshot shows the server running the mashup page.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/runningserver.PNG)
 
@@ -44,11 +44,11 @@ https://soundcloud.com/user-718761990/texttospeech/s-xp7HV
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/mashupop2.PNG)
 
-**JSON data retrieved from the server:**
+**JSON data retrieved from the server:** The below screenshot is the JSON data that is being retrieved for the Ronaldo image from clarifai API.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/retrivedjason.PNG)
 
-**JSON data retribed from server 2:**
+**JSON data retribed from server 2:** The below screenshot is the JSON data that is being retrieved for the Sachin image from clarifai API.
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/sachinjson.PNG)
 
