@@ -1,8 +1,8 @@
-**Name:** Mudunuri Sri Sai Sarat Chandra Varma
-**Class Id:** 52
-**Mail:** smyx4@mail.umkc.edu
+**Name:** Mudunuri Sri Sai Sarat Chandra Varma <br></br>
+**Class Id:** 52 <br></br>
+**Mail:** smyx4@mail.umkc.edu <br></br>
 
-Objective: The objective of this Lab Assignment is to create a Private REST service that is Mashup of atleast two public REST services and to use this private web service in web/mobile/hybrid application.
+**Objective:** The objective of this Lab Assignment is to create a Private REST service that is Mashup of atleast two public REST services and to use this private web service in web/mobile/hybrid application.
 ### API's used for Mashup:
 * Clarifai
 * uClassify
