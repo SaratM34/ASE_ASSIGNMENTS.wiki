@@ -48,6 +48,10 @@ https://soundcloud.com/user-718761990/texttospeech/s-xp7HV
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/retrivedjason.PNG)
 
+**JSON data retribed from server 2:**
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/sachinjson.PNG)
+
 
 
 
