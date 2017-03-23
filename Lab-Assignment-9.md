@@ -46,11 +46,11 @@ https://soundcloud.com/user-718761990/texttospeech/s-xp7HV
 
 **JSON data retrieved from the server:** The below screenshot is the JSON data that is being retrieved for the Ronaldo image from clarifai API.
 
-![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/retrivedjason.PNG)
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/gettags1.PNG)
 
 **JSON data retribed from server 2:** The below screenshot is the JSON data that is being retrieved for the Sachin image from clarifai API.
 
-![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/sachinjson.PNG)
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment9/Documentation/gettags2.PNG)
 
 
 
