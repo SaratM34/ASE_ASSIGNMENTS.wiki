@@ -6,3 +6,4 @@
 **Objective:** The main objective of this application is to develop REST services for CRUD operation using MongoDB. The application must contain registration, login and home page where user can register and can perform read, update and delete operations on the data.
 
 ## Screenshots:
+
