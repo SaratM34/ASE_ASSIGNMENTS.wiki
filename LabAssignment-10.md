@@ -65,6 +65,14 @@
 
 ![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment10/Documentation/success.PNG)
 
+* **Loginpage:**
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment10/Documentation/Beanstalklogin.PNG)
+
+* **Homepage:**
+
+![](https://github.com/SaratM34/ASE_ASSIGNMENTS/blob/master/Assignment10/Documentation/homeamazon.PNG)
+
 ## AmazonWebServices Hosted Link:
 
 
