@@ -1,5 +1,5 @@
-**Name:** Mudunuri Sri Sai Sarat Chandra Varma
-**Class Id:** 52
+**Name:** Mudunuri Sri Sai Sarat Chandra Varma <br></br>
+**Class Id:** 52 <br></br>
 **Email:** smyx4@mail.umkc.edu
 
 
